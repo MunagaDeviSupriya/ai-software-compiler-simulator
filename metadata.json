@@ -1,0 +1,6 @@
+{
+  "name": "AI Software Compiler Simulator",
+  "description": "An advanced multi-stage AI software generation compiler that translates natural language into structured config, validates and repairs schemas, and runs the result in an interactive live simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
